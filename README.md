@@ -110,5 +110,5 @@ Feedback, bug reports, and feature ideas are always welcome! Feel free to open a
 ## 👤 Author
 
 **Mahmoud Jamal**  
-- LinkedIn: `[Your LinkedIn URL]`
-- GitHub: `https://github.com/<your-username>`
+- LinkedIn: www.linkedin.com/in/mahmood-jamal
+- GitHub: `https://github.com/MahmoudGamalijw8
