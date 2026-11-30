@@ -2,11 +2,8 @@
 
 An interactive, zero-dependency learning lab for **Data Structures, Sorting, and Searching Algorithms** — built to make what happens **under the hood in memory** visible, intuitive, and directly linked to real code.
 
-🔗 **Live Demo:** `https://<your-username>.github.io/dsa-visual-studio/`
+🔗 **Live Demo:** `https://MahmoudGamalijw8.github.io/dsa-visual-studio/`
 
-> *(Tip: Replace this line with a screenshot or short GIF of the visualizer in action!)*
-
----
 
 ## ✨ Why This Project?
 
